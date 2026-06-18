@@ -1,0 +1,6 @@
+{
+  "name": "The Barrel House",
+  "description": "Premium luxury hotel, fine dining restaurant, and event space offering elegant rooms and sophisticated hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
